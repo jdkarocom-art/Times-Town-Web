@@ -1,0 +1,1 @@
+Times Town multi-page Next.js project\n\nRoutes: /, /about, /contact, /times-town-infra, /times-town-enterprises, /jd-karo\n\nRun npm install and npm run dev.\nCorporate contact details and business descriptions need confirmation.\n
